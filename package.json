@@ -20,7 +20,7 @@
     "start": "BROWSER=none WDS_SOCKET_PORT=0 vite --port 3000",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "vitest"
+    "test": "jest"
   },
   "eslintConfig": {
     "extends": [
@@ -41,9 +41,14 @@
     ]
   },
   "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@babel/preset-react": "^7.28.5",
     "@vitejs/plugin-react": "^4.7.0",
+    "babel-jest": "^30.2.0",
+    "jest": "^30.2.0",
+    "jest-environment-jsdom": "^30.2.0",
     "jsdom": "^26.1.0",
-    "vite": "^6.3.6",
-    "vitest": "^3.0.7"
+    "vite": "^6.3.6"
   }
 }
